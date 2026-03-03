@@ -1,0 +1,39 @@
+{
+  "name": "sfcc-a11y",
+  "version": "0.1.0",
+  "description": "Zero-config WCAG accessibility CLI for SFCC ISML and XML files",
+  "bin": {
+    "sfcc-a11y": "./bin/sfcc-a11y.js"
+  },
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "bin/",
+    "lib/"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@html-eslint/parser": "^0.23.0",
+    "commander": "^12.0.0",
+    "eslint": "^9.0.0",
+    "eslint-plugin-sfcc-a11y": "file:../eslint-plugin-sfcc-a11y"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.4",
+    "@vitest/coverage-v8": "^2.0.0",
+    "globals": "^17.4.0",
+    "prettier": "^3.8.1",
+    "vitest": "^2.0.0"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  }
+}
