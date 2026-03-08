@@ -1,9 +1,9 @@
 {
   "name": "sfcc-a11y",
-  "version": "0.1.0",
+  "version": "1.0.0-alpha.0",
   "description": "Zero-config WCAG accessibility CLI for SFCC ISML and XML files",
   "bin": {
-    "sfcc-a11y": "./bin/sfcc-a11y.js"
+    "sfcc-a11y": "bin/sfcc-a11y.js"
   },
   "main": "index.js",
   "files": [
@@ -14,11 +14,21 @@
   "engines": {
     "node": ">=18"
   },
+  "author": "Nicola Carkaxhija",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nicolacarkaxhija/sfcc-a11y.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nicolacarkaxhija/sfcc-a11y/issues"
+  },
+  "homepage": "https://github.com/nicolacarkaxhija/sfcc-a11y#readme",
   "dependencies": {
     "@html-eslint/parser": "^0.23.0",
     "commander": "^12.0.0",
     "eslint": "^9.0.0",
-    "eslint-plugin-sfcc-a11y": "file:../eslint-plugin-sfcc-a11y"
+    "eslint-plugin-sfcc-a11y": "1.0.0-alpha.0"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.4",
